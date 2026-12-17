@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prempal | Portfolio</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f8;
+            color: #222222;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #1e3a5f;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        nav a {
+            color: #ffd166;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        h2 {
+            color: #1e3a5f;
+            border-bottom: 2px solid #ffd166;
+            padding-bottom: 5px;
+        }
+
+        #skills ul {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            list-style: none;
+            padding: 0;
+        }
+
+        #skills li {
+            background-color: #1e3a5f;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+        }
+
+        #projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 15px;
+        }
+
+        #projects h2 {
+            grid-column: 1 / -1;
+        }
+
+        #projects div {
+            border: 1px solid #dddddd;
+            padding: 10px 15px;
+            border-radius: 8px;
+        }
+
+        footer {
+            text-align: center;
+            color: #555555;
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            nav a {
+                display: inline-block;
+                padding: 5px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header id="top">
+        <h1>Prempal</h1>
+        <p>Learning HTML, CSS, JavaScript and C++</p>
+
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#projects">Projects</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <h2>About me</h2>
+            <p>I am from India. I started coding from zero in December 2026.</p>
+            <p>I study every day and I want to build secure websites.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML (learning)</li>
+                <li>CSS (learning)</li>
+                <li>Python (learning)</li>
+                <li>JavaScript (learning)</li>
+            </ul>
+        </section>
+
+        <section id="projects">
+            <h2>Projects</h2>
+
+            <div>
+                <h3>Password Strength Checker</h3>
+                <p>A Python program that tells if a password is weak, medium or strong.</p>
+            </div>
+
+            <div>
+                <h3>Live Clock and Calculator</h3>
+                <p>A JavaScript page with a clock and a small calculator.</p>
+            </div>
+
+            <div>
+                <h3>Contact Book</h3>
+                <p>A Python and Flask app that saves contacts in a database.</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Email: <a href="mailto:prempal.dev57@gmail.com">prempal.dev57@gmail.com</a></p>
+            <p>GitHub: <a href="https://github.com/prempaldev57-hue">prempaldev57-hue</a></p>
+        </section>
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 Prempal</p>
+        <a href="#top">Back to top</a>
+    </footer>
+</body>
+</html>
